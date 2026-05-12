@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电信客户流失分析报告</title>
+    <link href="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .hero { background: linear-gradient(135deg, #007bff 0%, #0056b3 100%); color: white; padding: 60px 0; margin-bottom: 30px; }
+        .card { border: none; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        h2 { color: #0056b3; border-left: 5px solid #0056b3; padding-left: 15px; margin-top: 30px; }
+    </style>
+</head>
+<body>
+    <div class="hero text-center">
+        <h1>电信客户流失 - 生存分析报告</h1>
+        <p class="lead">基于 PySpark 与 机器学习的数据挖掘实验</p>
+    </div>
+
+    <div class="container">
+        <div class="card p-4">
+            <h2>1. 项目背景</h2>
+            <p>本报告旨在通过 IBM Telco 数据集，利用生存分析（Survival Analysis）预测客户流失风险，并识别影响客户生命周期价值（CLV）的关键驱动因素。</p>
+            
+            <h2>2. 核心分析结论 (Task 2)</h2>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item"><strong>KM 曲线分析：</strong> 发现合同类型（Contract）是影响留存的最显著因素，按月付费用户在初期流失率极高。</li>
+                <li class="list-group-item"><strong>风险因素：</strong> 光纤用户（Fiber Optic）虽然收费高，但流失风险远高于 DSL 用户。</li>
+                <li class="list-group-item"><strong>预测模型：</strong> 通过 Cox 比例风险模型，我们可以精准识别出高危流失人群。</li>
+            </ul>
+
+            <h2>3. LLM 评估发现 (Task 3)</h2>
+            <p>在 Text-to-SQL 测试中，我们发现 LLM 在处理复杂字段类型排序和 MySQL 方言函数时存在局限性，证明了人类专家审计的重要性。</p>
+        </div>
+    </div>
+
+    <footer class="text-center py-4 text-muted">
+        &copy; 2026 Your Name - Data Science Project
+    </footer>
+</body>
+</html>
